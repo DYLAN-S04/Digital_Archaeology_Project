@@ -11,8 +11,11 @@ UML diagrams offer archaeologists a standardised way to organise, communicate, a
 
 ## Figure Descriptions and titles
 Figure 1: A class diagram of what could have happened to a pot in the past
-Figure 2: Sequence Diagram for a theoretical pottery business
+
+Figure 2: Sequence Diagram for a theoretical pottery business 
+
 Figure 3: Sequence Diagram for a simplified view of a dig (Harris Matrix practice problem as reference)
+
 Figure 4: A state machine diagram detailing steps to ensure artifact safety
 
 ## References
