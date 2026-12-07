@@ -13,3 +13,4 @@ An issue i encountered while making this which i think is clear in the figures i
 
 ##other comments
 This was a very interesting thought exercise for me aside from it being a PDAP for the class. Since there is no data to transform or analyze I decided to write a report to argue my point a little more.
+A lot of this project was me reading literature on archaology and its current use of the UML diagram.
